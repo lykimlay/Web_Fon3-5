@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        box-sizing: border-box;
+        padding: 0;
+
+    }
+    .parent :first-child{
+        color: deeppink;
+    }
+    .parent :last-child{
+        color: darkorchid;
+    }
+    .parent :nth-child(2){
+        color: gold;
+    }
+    .parent :nth-child(3){
+        color: rgb(255, 51, 0);
+    }
+    .parent :nth-child(4){
+        color: rgb(0, 255, 0);
+    }
+    input:checked{
+        width: 100px;
+        height: 100px;
+    }
+
+</style>
+<body>
+    <div class="parent">
+        <h1>this is child1</h1>
+        <h2>this is child1</h2>
+        <h3>this is child1</h3>
+        <h4>this is child1</h4>
+        <h5>this is child1</h5>
+        
+    </div>
+    <input type="checkbox">
+</body>
+</html>

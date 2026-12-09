@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .box{
+        width: 150px;
+        height: 150px;
+        background-color: blue;
+        transition: all 0.5s ease-in-out;
+    }
+    .box:hover{
+        background-color: crimson;
+    }
+    button{
+        /* width: 100px;
+        height: 50px; */
+        color: white;
+        background-color: blue;
+        transition: all 0.5s ease-in-out;
+    }
+    button:focus{
+        background-color: darkorchid;
+    }
+    .box1{
+        width: 150px;
+        height: 150px;
+        background-color: rgb(255, 55, 0);
+        animation: boxAnimation 0.5s ease-in-out infinite;
+    }
+    @keyframes boxAnimation {
+        0%{
+            background-color: deeppink;
+        }50%{
+            background-color: rgb(250, 176, 2);
+        }100%{
+            background-color: yellow;
+        }
+    }
+</style>
+<body>
+    <div class="box"></div>
+
+    <br>
+    <button>Open the door</button>
+    <br>
+    <br>
+    <br>
+    
+
+
+
+    <div class="box1">
+
+
+    </div>
+</body>
+</html>
